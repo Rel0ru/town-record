@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "town-record",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-08",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "town-record", "database_id": "9c82b9c7-da04-4a72-8bb9-59fb26d06abd", "migrations_dir": "migrations" }
+  ],
+  // Twice an hour. Each run fills in any of the last five days a town is missing.
+  "triggers": { "crons": ["7,37 * * * *"] },
+  "observability": { "enabled": true }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "town-record",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Every town gets one song that never ends, written by its real weather and rivers.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test test/*.test.mjs",
+    "places": "node scripts/build-places.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1",
+    "zipcodes": "8.0.0"
+  }
+}
